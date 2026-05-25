@@ -1,0 +1,329 @@
+{
+  "enabled": true,
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "banner": {
+    "enabled": true,
+    "headline": "Featured apps",
+    "message": "Explore more useful apps and websites.",
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker - Decision Making",
+        "description": "Spin wheels, roll dice, and use playful tools for fast group decisions.",
+        "ctaLabel": "Install",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "Compare jobs, understand pay, and manage work life with smarter tools.",
+        "ctaLabel": "Install",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow : Stop Bad habits",
+        "description": "Pause when an urge hits, follow quick rescue actions, and track small wins for better habits.",
+        "ctaLabel": "Install",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "Single and divorced dating app",
+        "description": "Private chat, local dating, and a lower-pressure way to meet after divorce.",
+        "ctaLabel": "Install",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA Anonymous Chat",
+        "description": "Private conversations and low-pressure dating for singles in the USA.",
+        "ctaLabel": "Install",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "Receive SMS online with free public phone numbers by country. No registration or app install needed.",
+        "ctaLabel": "Open",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/"
+      }
+    ]
+  },
+  "popup": {
+    "enabled": true,
+    "headline": "Featured app",
+    "message": "Tap anywhere on this ad to open the app, store, or website.",
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker - Decision Making",
+        "description": "Spin wheels, roll dice, and use playful tools for fast group decisions.",
+        "ctaLabel": "View in Store",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "Fun decision tools for quick answers",
+          "message": "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools.",
+          "introduction": "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools.",
+          "highlights": [
+            "Spin wheels, roll dice, and use playful tools for fast group decisions.",
+            "Fun decision tools for quick answers",
+            "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "Compare jobs, understand pay, and manage work life with smarter tools.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "Compare jobs, evaluate pay, and work smarter",
+          "message": "Evaluate work value beyond salary and organize everyday work decisions.",
+          "introduction": "Evaluate work value beyond salary and organize everyday work decisions.",
+          "highlights": [
+            "Compare jobs, understand pay, and manage work life with smarter tools.",
+            "Compare jobs, evaluate pay, and work smarter",
+            "Evaluate work value beyond salary and organize everyday work decisions."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow : Stop Bad habits",
+        "description": "Pause when an urge hits, follow quick rescue actions, and track small wins for better habits.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "promo": {
+          "headline": "Pause before the urge",
+          "message": "Stop, choose a short rescue action, and log a small win when a bad habit urge appears.",
+          "introduction": "Stop, choose a short rescue action, and log a small win when a bad habit urge appears.",
+          "highlights": [
+            "Pause when an urge hits, follow quick rescue actions, and track small wins for better habits.",
+            "Pause before the urge",
+            "Stop, choose a short rescue action, and log a small win when a bad habit urge appears."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "Single and divorced dating app",
+        "description": "Private chat, local dating, and a lower-pressure way to meet after divorce.",
+        "ctaLabel": "View in Store",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "A privacy-first dating app for life after divorce",
+          "message": "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation.",
+          "introduction": "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation.",
+          "highlights": [
+            "Private chat, local dating, and a lower-pressure way to meet after divorce.",
+            "A privacy-first dating app for life after divorce",
+            "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA Anonymous Chat",
+        "description": "Private conversations and low-pressure dating for singles in the USA.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "Private chat and dating for USA singles",
+          "message": "Start simpler private conversations and meet new connections with less pressure.",
+          "introduction": "Start simpler private conversations and meet new connections with less pressure.",
+          "highlights": [
+            "Private conversations and low-pressure dating for singles in the USA.",
+            "Private chat and dating for USA singles",
+            "Start simpler private conversations and meet new connections with less pressure."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "Receive SMS online with free public phone numbers by country. No registration or app install needed.",
+        "ctaLabel": "Open Website",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "Receive SMS online without registration",
+          "message": "Browse public phone numbers by country and view recent SMS messages online.",
+          "introduction": "Browse public phone numbers by country and view recent SMS messages online.",
+          "highlights": [
+            "Receive SMS online with free public phone numbers by country. No registration or app install needed.",
+            "Receive SMS online without registration",
+            "Browse public phone numbers by country and view recent SMS messages online."
+          ]
+        }
+      }
+    ]
+  },
+  "rewarded": {
+    "enabled": true,
+    "headline": "Bonus unlock in progress",
+    "message": "Stay on this screen until the timer ends, or tap anywhere to open the app, store, or website.",
+    "countdownSeconds": 50,
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker - Decision Making",
+        "description": "Spin wheels, roll dice, and use playful tools for fast group decisions.",
+        "ctaLabel": "View in Store",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "Fun decision tools for quick answers",
+          "message": "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools.",
+          "introduction": "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools.",
+          "highlights": [
+            "Spin wheels, roll dice, and use playful tools for fast group decisions.",
+            "Fun decision tools for quick answers",
+            "Turn indecision into fast, playful choices with wheels, cards, dice, and random pick tools."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "Compare jobs, understand pay, and manage work life with smarter tools.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "Compare jobs, evaluate pay, and work smarter",
+          "message": "Evaluate work value beyond salary and organize everyday work decisions.",
+          "introduction": "Evaluate work value beyond salary and organize everyday work decisions.",
+          "highlights": [
+            "Compare jobs, understand pay, and manage work life with smarter tools.",
+            "Compare jobs, evaluate pay, and work smarter",
+            "Evaluate work value beyond salary and organize everyday work decisions."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow : Stop Bad habits",
+        "description": "Pause when an urge hits, follow quick rescue actions, and track small wins for better habits.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "promo": {
+          "headline": "Pause before the urge",
+          "message": "Stop, choose a short rescue action, and log a small win when a bad habit urge appears.",
+          "introduction": "Stop, choose a short rescue action, and log a small win when a bad habit urge appears.",
+          "highlights": [
+            "Pause when an urge hits, follow quick rescue actions, and track small wins for better habits.",
+            "Pause before the urge",
+            "Stop, choose a short rescue action, and log a small win when a bad habit urge appears."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "Single and divorced dating app",
+        "description": "Private chat, local dating, and a lower-pressure way to meet after divorce.",
+        "ctaLabel": "View in Store",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "A privacy-first dating app for life after divorce",
+          "message": "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation.",
+          "introduction": "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation.",
+          "highlights": [
+            "Private chat, local dating, and a lower-pressure way to meet after divorce.",
+            "A privacy-first dating app for life after divorce",
+            "Meet divorced singles and single parents through private chat, local discovery, and lighter-pressure conversation."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA Anonymous Chat",
+        "description": "Private conversations and low-pressure dating for singles in the USA.",
+        "ctaLabel": "View in Store",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "Private chat and dating for USA singles",
+          "message": "Start simpler private conversations and meet new connections with less pressure.",
+          "introduction": "Start simpler private conversations and meet new connections with less pressure.",
+          "highlights": [
+            "Private conversations and low-pressure dating for singles in the USA.",
+            "Private chat and dating for USA singles",
+            "Start simpler private conversations and meet new connections with less pressure."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "Receive SMS online with free public phone numbers by country. No registration or app install needed.",
+        "ctaLabel": "Open Website",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "Receive SMS online without registration",
+          "message": "Browse public phone numbers by country and view recent SMS messages online.",
+          "introduction": "Browse public phone numbers by country and view recent SMS messages online.",
+          "highlights": [
+            "Receive SMS online with free public phone numbers by country. No registration or app install needed.",
+            "Receive SMS online without registration",
+            "Browse public phone numbers by country and view recent SMS messages online."
+          ]
+        }
+      }
+    ]
+  }
+}

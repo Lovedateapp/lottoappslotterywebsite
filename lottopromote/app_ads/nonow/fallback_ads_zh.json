@@ -1,0 +1,329 @@
+{
+  "enabled": true,
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "banner": {
+    "enabled": true,
+    "headline": "精選應用",
+    "message": "探索更多實用 App 和網站。",
+    "ads": [
+      {
+        "id": "safetycheck",
+        "badge": "",
+        "title": "There? 安全報平安",
+        "description": "適合獨居、長者與旅行者的每日安全報平安與即時提醒。",
+        "ctaLabel": "安裝",
+        "packageId": "com.there.safetycheck",
+        "url": "https://play.google.com/store/apps/details?id=com.there.safetycheck",
+        "iosUrl": ""
+      },
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 決策轉盤",
+        "description": "用轉盤、骰子和趣味工具，快速完成聚會、吃飯與日常選擇。",
+        "ctaLabel": "安裝",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "工作價值計算器",
+        "description": "比較工作、理解薪資價值，並用更清晰的工具管理工作生活。",
+        "ctaLabel": "安裝",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "iosUrl": ""
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "離婚與單身交友",
+        "description": "為離婚後重新開始的人提供私密聊天、附近交友與更低壓力的認識方式。",
+        "ctaLabel": "安裝",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 匿名聊天交友",
+        "description": "為美國單身人士提供更私密、更低壓力的聊天與交友方式。",
+        "ctaLabel": "安裝",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "按國家瀏覽免費公開 SMS 號碼，在瀏覽器查看最新訊息，無需註冊或安裝 App。",
+        "ctaLabel": "打開",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/"
+      }
+    ]
+  },
+  "popup": {
+    "enabled": true,
+    "headline": "精選應用",
+    "message": "點擊廣告即可打開 App、商店或網站。",
+    "ads": [
+      {
+        "id": "safetycheck",
+        "badge": "",
+        "title": "There? 安全報平安",
+        "description": "適合獨居、長者與旅行者的每日安全報平安與即時提醒。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.there.safetycheck",
+        "url": "https://play.google.com/store/apps/details?id=com.there.safetycheck",
+        "promo": {
+          "headline": "每日報平安與即時提醒",
+          "message": "一鍵確認安全，錯過報平安時可通知信任的聯絡人。",
+          "introduction": "一鍵確認安全，錯過報平安時可通知信任的聯絡人。",
+          "highlights": [
+            "適合獨居、長者與旅行者的每日安全報平安與即時提醒。",
+            "每日報平安與即時提醒",
+            "一鍵確認安全，錯過報平安時可通知信任的聯絡人。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 決策轉盤",
+        "description": "用轉盤、骰子和趣味工具，快速完成聚會、吃飯與日常選擇。",
+        "ctaLabel": "查看商店",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "把猶豫變成有趣又快速的選擇",
+          "message": "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。",
+          "introduction": "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。",
+          "highlights": [
+            "用轉盤、骰子和趣味工具，快速完成聚會、吃飯與日常選擇。",
+            "把猶豫變成有趣又快速的選擇",
+            "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "工作價值計算器",
+        "description": "比較工作、理解薪資價值，並用更清晰的工具管理工作生活。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "比較工作價值，讓職涯選擇更清楚",
+          "message": "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。",
+          "introduction": "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。",
+          "highlights": [
+            "比較工作、理解薪資價值，並用更清晰的工具管理工作生活。",
+            "比較工作價值，讓職涯選擇更清楚",
+            "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "離婚與單身交友",
+        "description": "為離婚後重新開始的人提供私密聊天、附近交友與更低壓力的認識方式。",
+        "ctaLabel": "查看商店",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "為離婚後重新開始設計的私密交友 App",
+          "message": "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。",
+          "introduction": "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。",
+          "highlights": [
+            "為離婚後重新開始的人提供私密聊天、附近交友與更低壓力的認識方式。",
+            "為離婚後重新開始設計的私密交友 App",
+            "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。"
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 匿名聊天交友",
+        "description": "為美國單身人士提供更私密、更低壓力的聊天與交友方式。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "美國單身人士的私密聊天與交友",
+          "message": "用更簡單、更低壓力的方式開始私密對話，認識新的連結。",
+          "introduction": "用更簡單、更低壓力的方式開始私密對話，認識新的連結。",
+          "highlights": [
+            "為美國單身人士提供更私密、更低壓力的聊天與交友方式。",
+            "美國單身人士的私密聊天與交友",
+            "用更簡單、更低壓力的方式開始私密對話，認識新的連結。"
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "按國家瀏覽免費公開 SMS 號碼，在瀏覽器查看最新訊息，無需註冊或安裝 App。",
+        "ctaLabel": "打開網站",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "不用註冊也能在線接收 SMS",
+          "message": "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。",
+          "introduction": "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。",
+          "highlights": [
+            "按國家瀏覽免費公開 SMS 號碼，在瀏覽器查看最新訊息，無需註冊或安裝 App。",
+            "不用註冊也能在線接收 SMS",
+            "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。"
+          ]
+        }
+      }
+    ]
+  },
+  "rewarded": {
+    "enabled": true,
+    "headline": "獎勵解鎖中",
+    "message": "請停留到倒數結束，或點擊打開 App、商店或網站。",
+    "countdownSeconds": 50,
+    "ads": [
+      {
+        "id": "safetycheck",
+        "badge": "",
+        "title": "There? 安全報平安",
+        "description": "適合獨居、長者與旅行者的每日安全報平安與即時提醒。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.there.safetycheck",
+        "url": "https://play.google.com/store/apps/details?id=com.there.safetycheck",
+        "promo": {
+          "headline": "每日報平安與即時提醒",
+          "message": "一鍵確認安全，錯過報平安時可通知信任的聯絡人。",
+          "introduction": "一鍵確認安全，錯過報平安時可通知信任的聯絡人。",
+          "highlights": [
+            "適合獨居、長者與旅行者的每日安全報平安與即時提醒。",
+            "每日報平安與即時提醒",
+            "一鍵確認安全，錯過報平安時可通知信任的聯絡人。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 決策轉盤",
+        "description": "用轉盤、骰子和趣味工具，快速完成聚會、吃飯與日常選擇。",
+        "ctaLabel": "查看商店",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "把猶豫變成有趣又快速的選擇",
+          "message": "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。",
+          "introduction": "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。",
+          "highlights": [
+            "用轉盤、骰子和趣味工具，快速完成聚會、吃飯與日常選擇。",
+            "把猶豫變成有趣又快速的選擇",
+            "用轉盤、卡片、骰子和隨機工具，更快做出日常決定。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "工作價值計算器",
+        "description": "比較工作、理解薪資價值，並用更清晰的工具管理工作生活。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "比較工作價值，讓職涯選擇更清楚",
+          "message": "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。",
+          "introduction": "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。",
+          "highlights": [
+            "比較工作、理解薪資價值，並用更清晰的工具管理工作生活。",
+            "比較工作價值，讓職涯選擇更清楚",
+            "不只看薪水，也幫你評估時間、成本、工作條件和日常安排。"
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "離婚與單身交友",
+        "description": "為離婚後重新開始的人提供私密聊天、附近交友與更低壓力的認識方式。",
+        "ctaLabel": "查看商店",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "為離婚後重新開始設計的私密交友 App",
+          "message": "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。",
+          "introduction": "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。",
+          "highlights": [
+            "為離婚後重新開始的人提供私密聊天、附近交友與更低壓力的認識方式。",
+            "為離婚後重新開始設計的私密交友 App",
+            "透過私密聊天、附近探索和更輕鬆的交流方式，認識離婚單身者與單親人士。"
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 匿名聊天交友",
+        "description": "為美國單身人士提供更私密、更低壓力的聊天與交友方式。",
+        "ctaLabel": "查看商店",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "美國單身人士的私密聊天與交友",
+          "message": "用更簡單、更低壓力的方式開始私密對話，認識新的連結。",
+          "introduction": "用更簡單、更低壓力的方式開始私密對話，認識新的連結。",
+          "highlights": [
+            "為美國單身人士提供更私密、更低壓力的聊天與交友方式。",
+            "美國單身人士的私密聊天與交友",
+            "用更簡單、更低壓力的方式開始私密對話，認識新的連結。"
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "按國家瀏覽免費公開 SMS 號碼，在瀏覽器查看最新訊息，無需註冊或安裝 App。",
+        "ctaLabel": "打開網站",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "不用註冊也能在線接收 SMS",
+          "message": "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。",
+          "introduction": "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。",
+          "highlights": [
+            "按國家瀏覽免費公開 SMS 號碼，在瀏覽器查看最新訊息，無需註冊或安裝 App。",
+            "不用註冊也能在線接收 SMS",
+            "按國家瀏覽公開電話號碼，直接查看最新 SMS 訊息。"
+          ]
+        }
+      }
+    ]
+  }
+}

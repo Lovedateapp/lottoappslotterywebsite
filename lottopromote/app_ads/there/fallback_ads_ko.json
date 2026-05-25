@@ -1,0 +1,329 @@
+{
+  "enabled": true,
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "banner": {
+    "enabled": true,
+    "headline": "추천 앱",
+    "message": "더 많은 유용한 앱과 웹사이트를 확인해 보세요.",
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 결정 도구",
+        "description": "룰렛과 주사위로 식사, 게임, 순서 등 빠르게 결정하세요.",
+        "ctaLabel": "설치",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "일자리 비교, 급여 가치 확인, 업무 생활 정리를 한곳에서.",
+        "ctaLabel": "설치",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow 나쁜 습관 멈추기",
+        "description": "충동이 올라올 때 잠깐 멈추고 짧은 행동으로 나쁜 습관을 지나가세요.",
+        "ctaLabel": "설치",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "이혼 후 싱글 데이팅",
+        "description": "이혼 후 만남을 위한 비공개 채팅과 부담 적은 지역 연결.",
+        "ctaLabel": "설치",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 익명 채팅",
+        "description": "미국 싱글을 위한 부담 적은 비공개 대화와 만남.",
+        "ctaLabel": "설치",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "국가별 무료 공개 SMS 번호로 브라우저에서 최근 메시지를 확인하세요. 가입이나 설치가 필요 없습니다.",
+        "ctaLabel": "열기",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/"
+      }
+    ]
+  },
+  "popup": {
+    "enabled": true,
+    "headline": "추천 앱",
+    "message": "광고를 탭하면 앱, 스토어 또는 웹사이트가 열립니다.",
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 결정 도구",
+        "description": "룰렛과 주사위로 식사, 게임, 순서 등 빠르게 결정하세요.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "망설임을 빠르고 재미있는 선택으로",
+          "message": "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다.",
+          "introduction": "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다.",
+          "highlights": [
+            "룰렛과 주사위로 식사, 게임, 순서 등 빠르게 결정하세요.",
+            "망설임을 빠르고 재미있는 선택으로",
+            "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "일자리 비교, 급여 가치 확인, 업무 생활 정리를 한곳에서.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "일자리 가치와 급여를 더 명확하게 비교",
+          "message": "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다.",
+          "introduction": "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다.",
+          "highlights": [
+            "일자리 비교, 급여 가치 확인, 업무 생활 정리를 한곳에서.",
+            "일자리 가치와 급여를 더 명확하게 비교",
+            "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow 나쁜 습관 멈추기",
+        "description": "충동이 올라올 때 잠깐 멈추고 짧은 행동으로 나쁜 습관을 지나가세요.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "promo": {
+          "headline": "충동 전에 잠깐 멈추기",
+          "message": "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요.",
+          "introduction": "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요.",
+          "highlights": [
+            "충동이 올라올 때 잠깐 멈추고 짧은 행동으로 나쁜 습관을 지나가세요.",
+            "충동 전에 잠깐 멈추기",
+            "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "이혼 후 싱글 데이팅",
+        "description": "이혼 후 만남을 위한 비공개 채팅과 부담 적은 지역 연결.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "이혼 후 새로운 시작을 위한 비공개 데이팅 앱",
+          "message": "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다.",
+          "introduction": "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다.",
+          "highlights": [
+            "이혼 후 만남을 위한 비공개 채팅과 부담 적은 지역 연결.",
+            "이혼 후 새로운 시작을 위한 비공개 데이팅 앱",
+            "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 익명 채팅",
+        "description": "미국 싱글을 위한 부담 적은 비공개 대화와 만남.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "미국 싱글을 위한 비공개 채팅과 데이팅",
+          "message": "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요.",
+          "introduction": "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요.",
+          "highlights": [
+            "미국 싱글을 위한 부담 적은 비공개 대화와 만남.",
+            "미국 싱글을 위한 비공개 채팅과 데이팅",
+            "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "국가별 무료 공개 SMS 번호로 브라우저에서 최근 메시지를 확인하세요. 가입이나 설치가 필요 없습니다.",
+        "ctaLabel": "웹사이트 열기",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "가입 없이 온라인으로 SMS 받기",
+          "message": "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다.",
+          "introduction": "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다.",
+          "highlights": [
+            "국가별 무료 공개 SMS 번호로 브라우저에서 최근 메시지를 확인하세요. 가입이나 설치가 필요 없습니다.",
+            "가입 없이 온라인으로 SMS 받기",
+            "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다."
+          ]
+        }
+      }
+    ]
+  },
+  "rewarded": {
+    "enabled": true,
+    "headline": "보너스 잠금 해제 중",
+    "message": "타이머가 끝날 때까지 이 화면에 머물거나 탭해서 앱, 스토어 또는 웹사이트를 여세요.",
+    "countdownSeconds": 50,
+    "ads": [
+      {
+        "id": "decisionwheel",
+        "badge": "",
+        "title": "Ai Picker 결정 도구",
+        "description": "룰렛과 주사위로 식사, 게임, 순서 등 빠르게 결정하세요.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "pick.choice.decisionwheel",
+        "url": "https://play.google.com/store/apps/details?id=pick.choice.decisionwheel",
+        "promo": {
+          "headline": "망설임을 빠르고 재미있는 선택으로",
+          "message": "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다.",
+          "introduction": "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다.",
+          "highlights": [
+            "룰렛과 주사위로 식사, 게임, 순서 등 빠르게 결정하세요.",
+            "망설임을 빠르고 재미있는 선택으로",
+            "룰렛, 카드, 주사위, 랜덤 선택 도구로 일상 결정을 더 빠르게 도와줍니다."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "jobvalue",
+        "badge": "",
+        "title": "Job Value Calculator",
+        "description": "일자리 비교, 급여 가치 확인, 업무 생활 정리를 한곳에서.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.worthjob.calculator.jobvalue",
+        "url": "",
+        "promo": {
+          "headline": "일자리 가치와 급여를 더 명확하게 비교",
+          "message": "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다.",
+          "introduction": "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다.",
+          "highlights": [
+            "일자리 비교, 급여 가치 확인, 업무 생활 정리를 한곳에서.",
+            "일자리 가치와 급여를 더 명확하게 비교",
+            "급여뿐 아니라 시간, 비용, 조건까지 고려해 일의 가치를 평가하도록 돕습니다."
+          ]
+        },
+        "iosUrl": ""
+      },
+      {
+        "id": "getridofanything",
+        "badge": "",
+        "title": "NoNow 나쁜 습관 멈추기",
+        "description": "충동이 올라올 때 잠깐 멈추고 짧은 행동으로 나쁜 습관을 지나가세요.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.nonowapp.getridofanything",
+        "url": "https://play.google.com/store/apps/details?id=com.nonowapp.getridofanything",
+        "promo": {
+          "headline": "충동 전에 잠깐 멈추기",
+          "message": "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요.",
+          "introduction": "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요.",
+          "highlights": [
+            "충동이 올라올 때 잠깐 멈추고 짧은 행동으로 나쁜 습관을 지나가세요.",
+            "충동 전에 잠깐 멈추기",
+            "나쁜 습관 충동이 생겼을 때 멈추고 짧은 행동을 선택하며 작은 성공을 기록하세요."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/no-now-stop-bad-habits/id6767566376"
+      },
+      {
+        "id": "divorcedating",
+        "badge": "",
+        "title": "이혼 후 싱글 데이팅",
+        "description": "이혼 후 만남을 위한 비공개 채팅과 부담 적은 지역 연결.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "chat.divorcedatingandmatch",
+        "url": "https://play.google.com/store/apps/details?id=chat.divorcedatingandmatch",
+        "promo": {
+          "headline": "이혼 후 새로운 시작을 위한 비공개 데이팅 앱",
+          "message": "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다.",
+          "introduction": "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다.",
+          "highlights": [
+            "이혼 후 만남을 위한 비공개 채팅과 부담 적은 지역 연결.",
+            "이혼 후 새로운 시작을 위한 비공개 데이팅 앱",
+            "비공개 채팅, 주변 탐색, 부담 적은 대화로 이혼 싱글과 싱글 부모를 만날 수 있습니다."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/nearby-divorce-dating-app/id1265027002"
+      },
+      {
+        "id": "usadating",
+        "badge": "",
+        "title": "USA 익명 채팅",
+        "description": "미국 싱글을 위한 부담 적은 비공개 대화와 만남.",
+        "ctaLabel": "스토어에서 보기",
+        "packageId": "com.usadating.anonymouschat",
+        "url": "https://play.google.com/store/apps/details?id=com.usadating.anonymouschat",
+        "promo": {
+          "headline": "미국 싱글을 위한 비공개 채팅과 데이팅",
+          "message": "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요.",
+          "introduction": "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요.",
+          "highlights": [
+            "미국 싱글을 위한 부담 적은 비공개 대화와 만남.",
+            "미국 싱글을 위한 비공개 채팅과 데이팅",
+            "더 쉽고 부담 적은 방식으로 비공개 대화를 시작하고 새로운 연결을 만나보세요."
+          ]
+        },
+        "iosUrl": "https://apps.apple.com/us/app/us-europe-dating-app/id1245051395"
+      },
+      {
+        "id": "freesmsphonenumber",
+        "badge": "",
+        "title": "Free SMS Phone Number",
+        "description": "국가별 무료 공개 SMS 번호로 브라우저에서 최근 메시지를 확인하세요. 가입이나 설치가 필요 없습니다.",
+        "ctaLabel": "웹사이트 열기",
+        "packageId": "",
+        "url": "https://freesmsphonenumber.com/",
+        "iosUrl": "https://freesmsphonenumber.com/",
+        "promo": {
+          "headline": "가입 없이 온라인으로 SMS 받기",
+          "message": "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다.",
+          "introduction": "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다.",
+          "highlights": [
+            "국가별 무료 공개 SMS 번호로 브라우저에서 최근 메시지를 확인하세요. 가입이나 설치가 필요 없습니다.",
+            "가입 없이 온라인으로 SMS 받기",
+            "국가별 공개 전화번호를 찾아 최근 SMS 메시지를 온라인에서 확인할 수 있습니다."
+          ]
+        }
+      }
+    ]
+  }
+}
